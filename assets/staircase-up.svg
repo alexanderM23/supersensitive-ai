@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 550" font-family="'Segoe UI', Arial, sans-serif">
+  <rect width="800" height="550" fill="#fafafa" rx="6"/>
+
+  <!-- Title -->
+  <text x="400" y="30" text-anchor="middle" font-size="16" font-weight="bold" fill="#222">Staircase of Growth — The Forked Comb Supports</text>
+
+  <!-- ════════ THE STAIRCASE (ascending, rounded steps) ════════ -->
+  <rect x="60" y="330" width="120" height="55" rx="12" ry="12" fill="none" stroke="#333" stroke-width="2.5"/>
+  <rect x="145" y="280" width="120" height="55" rx="12" ry="12" fill="none" stroke="#333" stroke-width="2.5"/>
+  <rect x="230" y="230" width="120" height="55" rx="12" ry="12" fill="none" stroke="#333" stroke-width="2.5"/>
+  <rect x="315" y="180" width="120" height="55" rx="12" ry="12" fill="none" stroke="#333" stroke-width="2.5"/>
+  <rect x="400" y="130" width="120" height="55" rx="12" ry="12" fill="none" stroke="#333" stroke-width="2.5"/>
+  <rect x="485" y="80" width="120" height="55" rx="12" ry="12" fill="none" stroke="#333" stroke-width="2.5"/>
+
+  <!-- Step numbers -->
+  <text x="120" y="362" text-anchor="middle" font-size="11" fill="#666">1</text>
+  <text x="205" y="312" text-anchor="middle" font-size="11" fill="#666">2</text>
+  <text x="290" y="262" text-anchor="middle" font-size="11" fill="#666">3</text>
+  <text x="375" y="212" text-anchor="middle" font-size="11" fill="#666">4</text>
+  <text x="460" y="162" text-anchor="middle" font-size="11" fill="#666">5</text>
+  <text x="545" y="112" text-anchor="middle" font-size="11" fill="#666">6</text>
+
+  <!-- ════════ THE FORKED COMB (positioned HIGHER) ════════ -->
+  <!-- Main stem (vertical) -->
+  <line x1="340" y1="490" x2="340" y2="320" stroke="#333" stroke-width="3" stroke-linecap="round"/>
+  
+  <!-- Left branch — enters step 4 -->
+  <line x1="340" y1="320" x2="375" y2="200" stroke="#333" stroke-width="2.5" stroke-linecap="round"/>
+  
+  <!-- Right branch — enters step 5 (higher) -->
+  <line x1="340" y1="320" x2="460" y2="140" stroke="#333" stroke-width="2.5" stroke-linecap="round"/>
+  
+  <!-- Graft point marker -->
+  <circle cx="340" cy="320" r="5" fill="#27ae60" stroke="#333" stroke-width="1.5"/>
+
+  <!-- ════════ BLUE DOT — Push upward point ════════ -->
+  <circle cx="460" cy="137" r="6" fill="#2980b9" stroke="#1a5276" stroke-width="1.5"/>
+  <text x="475" y="125" font-size="10" fill="#2980b9" font-weight="bold">Push upward!</text>
+
+  <!-- Left branch enters step 4 -->
+  <circle cx="375" cy="200" r="4" fill="#27ae60" opacity="0.6"/>
+
+  <!-- Upward arrows -->
+  <path d="M375,198 L375,175 L370,180 M375,175 L380,180" stroke="#2980b9" stroke-width="1.5" fill="none"/>
+  <path d="M460,135 L460,112 L455,117 M460,112 L465,117" stroke="#2980b9" stroke-width="2" fill="none"/>
+
+  <!-- Labels -->
+  <text x="365" y="260" font-size="9" fill="#555" transform="rotate(-55,365,260)">left branch</text>
+  <text x="415" y="210" font-size="9" fill="#555" transform="rotate(-35,415,210)">right branch (higher)</text>
+
+  <!-- Tool label -->
+  <text x="340" y="510" text-anchor="middle" font-size="13" fill="#333" font-weight="bold">Forked Comb (grafted instrument)</text>
+  <text x="340" y="530" text-anchor="middle" font-size="11" fill="#888">Stem + grafted branch = instrument of creation</text>
+
+  <!-- Graft label -->
+  <text x="310" y="315" font-size="9" fill="#27ae60">graft point</text>
+
+  <!-- Trend line -->
+  <line x1="80" y1="355" x2="600" y2="105" stroke="#27ae60" stroke-width="1" stroke-dasharray="6,4" opacity="0.4"/>
+  <text x="610" y="102" font-size="10" fill="#27ae60" opacity="0.7">trend</text>
+
+  <!-- Caption -->
+  <text x="400" y="480" text-anchor="middle" font-size="12" fill="#888">Each step higher than the last. The forked comb pushes from below.</text>
+
+</svg>
